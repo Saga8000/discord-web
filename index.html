@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SemiX City Roleplay</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #1a0f2e 0%, #0f0c29 50%, #1a0f2e 100%);
+      background-attachment: fixed;
+    }
+    .card-hover {
+      transition: all 0.3s ease;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .card-hover:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px -5px rgba(124, 58, 237, 0.4);
+    }
+    .glow {
+      text-shadow: 0 0 10px rgba(124, 58, 237, 0.7);
+    }
+    .btn-glow {
+      position: relative;
+      overflow: hidden;
+      z-index: 1;
+    }
+    .btn-glow:before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+      transition: 0.5s;
+      z-index: -1;
+    }
+    .btn-glow:hover:before {
+      left: 100%;
+    }
+  </style>
+</head>
+  <header class="w-full flex justify-center py-6">
+    <img src="https://i.imgur.com/logo.png" alt="SemiX City Roleplay Logo" class="h-20 w-auto animate__animated animate__fadeInDown">
+  </header>
+  <body class="text-white flex flex-col items-center justify-center min-h-screen p-4 md:p-6 overflow-x-hidden">
+  <div class="fixed inset-0 -z-10">
+    <div class="absolute inset-0 bg-[url('https://i.imgur.com/3hXJ8mK.png')] opacity-5"></div>
+    <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-black/30"></div>
+  </div>
+
+  <!-- Logo -->
+  <div class="mb-8 animate__animated animate__fadeInDown">
+    <div class="relative group">
+      <div class="absolute -inset-1 bg-gradient-to-r from-purple-600 to-blue-500 rounded-full blur opacity-75 group-hover:opacity-100 transition duration-200 animate-pulse"></div>
+      <img src="logo.png" alt="SemiX Logo" class="relative w-48 mx-auto drop-shadow-xl transition-transform duration-300 group-hover:scale-105">
+    </div>
+  </div>
+
+  <!-- Welcome Section -->
+  <div class="text-center mb-10 animate__animated animate__fadeInUp animate__delay-1s">
+    <h1 class="text-4xl md:text-5xl font-extrabold mb-3 bg-clip-text text-transparent bg-gradient-to-r from-purple-400 to-blue-400">
+      Welcome to <span class="glow">SemiX</span>
+    </h1>
+    <h2 class="text-xl md:text-2xl font-semibold text-blue-300 mb-6">
+      <span class="inline-block">
+        <span class="animate-pulse">🚀</span> Ultimate City Roleplay Experience
+      </span>
+    </h2>
+    <p class="text-center max-w-2xl text-gray-200 text-lg leading-relaxed mb-8">
+      Immerse yourself in our vibrant roleplay community where every choice shapes your story.
+      <span class="block mt-2 text-blue-300 font-medium">Click anywhere to join our Discord server!</span>
+    </p>
+  </div>
+
+  <!-- Discord Button -->
+  <div class="relative group mb-16 animate__animated animate__fadeInUp animate__delay-1s">
+    <div class="absolute -inset-1 bg-gradient-to-r from-purple-500 to-blue-500 rounded-full blur opacity-75 group-hover:opacity-100 transition duration-200 animate-pulse"></div>
+    <a href="https://discord.gg/k76HvqHH" target="_blank" class="relative bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white font-bold px-8 py-4 rounded-full shadow-xl transition-all duration-300 transform hover:scale-105 flex items-center btn-glow">
+      <i class="fab fa-discord text-xl mr-2"></i>
+      Join Our Discord Community
+      <i class="fas fa-arrow-right ml-2 group-hover:ml-3 transition-all duration-300"></i>
+    </a>
+  </div>
+
+  <!-- Features -->
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl w-full px-4 mb-20">
+    <div class="card-hover bg-white/5 backdrop-blur-sm p-8 rounded-2xl shadow-2xl text-center transform transition-all duration-500 hover:scale-105 border border-white/10 hover:border-purple-500/30">
+      <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-br from-purple-500 to-blue-500 flex items-center justify-center text-2xl shadow-lg">
+        <i class="fas fa-users"></i>
+      </div>
+      <h3 class="text-xl font-bold mb-3 text-transparent bg-clip-text bg-gradient-to-r from-purple-300 to-blue-300">Active Community</h3>
+      <p class="text-gray-300 leading-relaxed">Join thousands of passionate players in our constantly growing, friendly roleplay community where every member matters.</p>
+    </div>
+    
+    <div class="card-hover bg-white/5 backdrop-blur-sm p-8 rounded-2xl shadow-2xl text-center transform transition-all duration-500 hover:scale-105 border border-white/10 hover:border-purple-500/30 animate__animated animate__fadeInUp animate__delay-1s">
+      <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-br from-blue-500 to-cyan-400 flex items-center justify-center text-2xl shadow-lg">
+        <i class="fas fa-city"></i>
+      </div>
+      <h3 class="text-xl font-bold mb-3 text-transparent bg-clip-text bg-gradient-to-r from-blue-300 to-cyan-300">Realistic City</h3>
+      <p class="text-gray-300 leading-relaxed">Explore a highly detailed city with realistic systems, economy, and endless opportunities for roleplay and adventure.</p>
+    </div>
+    
+    <div class="card-hover bg-white/5 backdrop-blur-sm p-8 rounded-2xl shadow-2xl text-center transform transition-all duration-500 hover:scale-105 border border-white/10 hover:border-purple-500/30 animate__animated animate__fadeInUp animate__delay-2s">
+      <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-br from-indigo-500 to-purple-500 flex items-center justify-center text-2xl shadow-lg">
+        <i class="fas fa-gamepad"></i>
+      </div>
+      <h3 class="text-xl font-bold mb-3 text-transparent bg-clip-text bg-gradient-to-r from-indigo-300 to-purple-300">24/7 Gaming</h3>
+      <p class="text-gray-300 leading-relaxed">Our dedicated servers run around the clock with active staff support, ensuring smooth gameplay whenever you're ready to play.</p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="mt-8 text-center animate__animated animate__fadeInUp animate__delay-2s">
+    <p class="text-sm text-gray-400 mb-4">
+      Ready to start your adventure? Click anywhere to join our 
+      <a href="https://discord.gg/k76HvqHH" target="_blank" class="text-blue-300 hover:text-white font-medium transition-colors duration-300">
+        Discord Community <i class="fas fa-external-link-alt text-xs ml-1"></i>
+      </a>
+    </p>
+    <div class="flex justify-center space-x-6 mt-6">
+      <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">
+        <i class="fab fa-twitter text-xl"></i>
+      </a>
+      <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">
+        <i class="fab fa-youtube text-xl"></i>
+      </a>
+      <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">
+        <i class="fab fa-tiktok text-xl"></i>
+      </a>
+    </div>
+    <p class="text-xs text-gray-500 mt-8">© 2023 SemiX Roleplay. All rights reserved.</p>
+  </div>
+
+  <script>
+    // Enhanced click handler with animation
+    document.body.addEventListener("click", (e) => {
+      // Don't trigger if clicking on links or buttons
+      if (e.target.tagName === 'A' || e.target.closest('a') || e.target.tagName === 'BUTTON' || e.target.closest('button')) {
+        return;
+      }
+      
+      // Create ripple effect
+      const ripple = document.createElement('div');
+      ripple.style.position = 'fixed';
+      ripple.style.width = '20px';
+      ripple.style.height = '20px';
+      ripple.style.borderRadius = '50%';
+      ripple.style.background = 'rgba(124, 58, 237, 0.6)';
+      ripple.style.pointerEvents = 'none';
+      ripple.style.transform = 'translate(-50%, -50%)';
+      ripple.style.animation = 'ripple 0.6s linear';
+      ripple.style.zIndex = '9999';
+      
+      // Position at click
+      ripple.style.left = `${e.clientX}px`;
+      ripple.style.top = `${e.clientY}px`;
+      
+      // Add to body
+      document.body.appendChild(ripple);
+      
+      // Open Discord after a short delay
+      setTimeout(() => {
+        window.open("https://discord.gg/k76HvqHH", "_blank");
+      }, 300);
+      
+      // Remove ripple after animation
+      setTimeout(() => {
+        ripple.remove();
+      }, 600);
+    });
+    
+    // Add keyframe for ripple animation
+    const style = document.createElement('style');
+    style.textContent = `
+      @keyframes ripple {
+        0% {
+          transform: translate(-50%, -50%) scale(0.5);
+          opacity: 1;
+        }
+        100% {
+          transform: translate(-50%, -50%) scale(20);
+          opacity: 0;
+        }
+      }
+    `;
+    document.head.appendChild(style);
+    
+    // Add scroll reveal animation
+    document.addEventListener('DOMContentLoaded', () => {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('animate__fadeInUp');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+      
+      // Observe all feature cards
+      document.querySelectorAll('.card-hover').forEach((card, index) => {
+        card.style.opacity = '0';
+        card.style.animationDelay = `${index * 0.1}s`;
+        observer.observe(card);
+      });
+    });
+  </script>
+  
+  <style>
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: rgba(0, 0, 0, 0.2);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(to bottom, #7c3aed, #4f46e5);
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: linear-gradient(to bottom, #6d28d9, #4338ca);
+    }
+  </style>
+
+</body>
+</html>
